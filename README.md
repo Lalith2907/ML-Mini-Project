@@ -139,13 +139,6 @@ Prerequisites
 
 -   Jupyter Notebook
 
-Required Libraries
-------------------
-
-text
-
-`pandas>=1.5.0 numpy>=1.23.0 matplotlib>=3.6.0 seaborn>=0.12.0 scikit-learn>=1.2.0 xgboost>=1.7.0 `
-
 Installation
 ------------
 
